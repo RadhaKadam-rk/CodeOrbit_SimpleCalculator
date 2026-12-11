@@ -1,5 +1,4 @@
 # CodeOrbit_SimpleCalculator
-# CodeOrbit_SimpleCalculator
 
 A Jupyter Notebook Python project that performs basic arithmetic operations with built-in error handling.
 
